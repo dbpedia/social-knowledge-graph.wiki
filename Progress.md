@@ -5,5 +5,10 @@
 
 # Project Progress
 
+**[17/05/2021]:** Proposal acceptance and community bonding period started.(excited)
+
+**[28/05/2021]:** Meet with my mentor. It was a bumpy ride (a frequent Internet problem) but we had a great time.
+
+**[03/06/2021]:** Meet all the students and mentors in DBpedia online. Glad to see each other!.
 
 
