@@ -11,4 +11,6 @@
 
 **[03/06/2021]:** Meet all the students and mentors in DBpedia online. Glad to see each other!.
 
+**[08/06/2021]:** struggling with endpoints installation these days:( and begin to read the two papers about social network.
+
 
