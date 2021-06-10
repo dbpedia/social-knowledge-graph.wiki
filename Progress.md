@@ -12,5 +12,8 @@
 **[03/06/2021]:** Meet all the students and mentors in DBpedia online. Glad to see each other!.
 
 **[08/06/2021]:** struggling with endpoints installation these days:( and begin to read the two papers about social network.
+**[10/06/2021]:**
+- endpoints installation -> change for online query(too big to load)
+- finish reading the 1st paper *Knowledge Graph Exploration where are we and where are we going* -> done with Xmind and have a better understanding of our track 
 
 
