@@ -12,8 +12,26 @@
 **[03/06/2021]:** Meet all the students and mentors in DBpedia online. Glad to see each other!.
 
 **[08/06/2021]:** struggling with endpoints installation these days:( and begin to read the two papers about social network.
+
 **[10/06/2021]:**
 - endpoints installation -> change for online query(too big to load)
 - finish reading the 1st paper *Knowledge Graph Exploration where are we and where are we going* -> done with Xmind and have a better understanding of our track 
+
+**[11/06/2021]:** Meet with my mentor.
+- Exchange ideas with my mentor
+  - Use 3 or more groups of entities from which extract the ego-networks, e.g scientists, companies, actors. From each group, select 2 or 3 entities.Save the obtained ego-networks.
+  - NLP could be integrated. Word Embeddings are used in some papers of the literature
+  - evaluate the similarity between two different entities such as Einstein and Kobe Bryant? Can we compute this similarity through the distances between the related graphs?(Graph Edit Distance, NetSimile) 
+
+**[16/06/2021]:**
+- finish getting the top 10 nodes by degree 
+  - data analysis
+  - data cleaning
+  - Is it necessary to distinguish between incoming and outgoing degrees?（For an ideal structure, two nodes should have an edge pointing to each other）
+
+**[18/06/2021]:**
+- update the program
+- problem: Always time out when querying -> solution: may get the json file manually
+
 
 
