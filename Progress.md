@@ -9,7 +9,7 @@
 
 **[28/05/2021]:** Meet with my mentor. It was a bumpy ride (a frequent Internet problem) but we had a great time.
 
-**[03/06/2021]:** Meet all the students and mentors in DBpedia online. Glad to see each other!.
+**[03/06/2021]:** Meet all the students and mentors in DBpedia online. Glad to see each other!
 
 **[08/06/2021]:** struggling with endpoints installation these days:( and begin to read the two papers about social network.
 
@@ -33,5 +33,15 @@
 - update the program
 - problem: Always time out when querying -> solution: may get the json file manually
 
+**[19/06/2021]:**
+- meet with mentor
+- change the order of program and tell the order I will be away 2 weeks for final exam weeks.
+
+**[22/06/2021]:**
+- draw the ego graph of scientists and get the top-10 suggestions by degree
+- the center entity could also be the object and this bugs need to be fixed.
+
+**[19/06/2021 - 01/07/2021]:** 
+- away for the final exam weeks
 
 
