@@ -44,4 +44,20 @@
 **[19/06/2021 - 01/07/2021]:** 
 - away for the final exam weeks
 
+**[02/07/2021]:**
+- make the data cleaning more reasonable to get the good results.
 
+**[05/07/2021 - 09/07/2021]:**
+- back to gsoc from the exams and school work
+- try several python package to do the visualization, try to find the most proper one
+  - pyecharts
+  - plotly
+  - pyvis
+
+**[10/07/2021]:**
+- meet with my mentor
+1. the network problems with my cloud sever when developing with jupyterlab  -> Switch to colaboratory and maybe use google free server
+2. discuss the visulization tools. compare their features, advantages and disadvantages and show the mentor with the example project programmed by these tools for this task -> choose the plotly 
+3. exchange the ideas with this task: we should not only focus on entity or the relationship. we should take both into consideration
+4. state the following week plan: continue to do the visualization.  
+ 
