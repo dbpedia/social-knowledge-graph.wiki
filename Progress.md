@@ -60,4 +60,15 @@
 2. discuss the visulization tools. compare their features, advantages and disadvantages and show the mentor with the example project programmed by these tools for this task -> choose the plotly 
 3. exchange the ideas with this task: we should not only focus on entity or the relationship. we should take both into consideration
 4. state the following week plan: continue to do the visualization.  
+
+**[17/07/2021]:**
+- meet with my mentor
+- State the possible way to do the entity importance computation -> need more statics analysis to see the resluts
+
+**[21/07/2021]:**
+
+Complete the code writing, enter the test, check whether the method is valid.
+
+**[21/07/2021]:**
+- meet with my mentor and share the results with him. Describe the continuous iterative process of the method.
  
