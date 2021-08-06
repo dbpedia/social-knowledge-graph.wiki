@@ -71,4 +71,8 @@ Complete the code writing, enter the test, check whether the method is valid.
 
 **[21/07/2021]:**
 - meet with my mentor and share the results with him. Describe the continuous iterative process of the method.
+
+**[30/07/2021]:**
+- finish the data cleaning and write a short essay about the idea
+- share the docs above with mentor and wait for his feedbacks.
  
